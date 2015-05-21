@@ -1,10 +1,16 @@
 ## ■ git rm
+
 バージョン管理下から外し、削除
-http://transitive.info/article/git/command/rm/
+
+[http://transitive.info/article/git/command/rm/]()
+
 ## ■.gitconfig
+
 .gitconfig 設定ファイル的なもの?!
-https://git-scm.com/book/ja/v1/使い始める-最初のGitの構成
-○ユーザー名、メール
+
+[使い始める-最初のGitの構成](https://git-scm.com/book/ja/v1/)
+
+○ ユーザー名、メール
 下記コマンドで設定可
 $ git config user.name "My Name"
 $ git config user.email me@example.com
